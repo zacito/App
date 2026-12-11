@@ -1,13 +1,20 @@
-# Launcher
+# App — Hello World Android Template
 
-Personal shortcut menu for Android. Home-screen icon opens a grid of
-shortcuts: site tiles open in the browser, app tiles launch the app.
+A minimal Android "Hello World" starter. Every push to `main` builds a debug APK with GitHub Actions — no Android Studio needed.
 
-- Add site (name + address) / Add app (pick from installed apps)
-- Long-press a tile to edit, move, or delete it
-- Shortcuts are stored on the phone; first run seeds a starter set
+## How to use
 
-Lives in the zacito/App repo (the app template, reused at Zac's
-direction 2026-12-11) so it inherits that repo's build workflow
-and signing secrets. Built by GitHub Actions on push to main;
-the APK is the `hello-world-apk` artifact.
+1. **Start from this template** — fork it or copy it as the base for a new app.
+2. **Make it yours:**
+   - `app/src/main/res/layout/activity_main.xml` — the screen layout
+   - `app/src/main/java/com/example/helloworld/MainActivity.java` — the code
+   - `app/src/main/res/values/strings.xml` — the app name (`app_name`)
+   - `app/src/main/res/drawable/ic_launcher.png` — the launcher icon (192×192 PNG)
+   - `app/build.gradle` — `applicationId`, `versionCode`, `versionName`
+3. **Push to `main`** — the Build APK workflow compiles it automatically.
+4. **Get the APK** — open the Actions tab → latest successful run → Artifacts → download `hello-world-apk` (a zip containing `app-debug.apk`), then install it on your phone.
+
+## Notes
+
+- Bump `versionCode` in `app/build.gradle` with each release so Android treats it as an update.
+- Debug builds are signed with the build machine's debug key.
